@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#081526">
+  <title>Just for you ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <section class="gate screen active" id="gate" aria-label="Passcode">
+      <div class="gate-card">
+        <span class="eyebrow">A little something for you</span>
+        <div class="heart-mark">♡</div>
+        <h1>halo cinta</h1>
+        <p class="hint">Clue: tanggal spesial, if you remember…</p>
+        <form id="unlock-form">
+          <label class="sr-only" for="passcode">Four digit passcode</label>
+          <input id="passcode" inputmode="numeric" autocomplete="one-time-code" maxlength="4" placeholder="· · · ·" aria-label="4 digit passcode">
+          <p class="error" id="error" aria-live="polite"></p>
+          <button class="primary" type="submit">SUBMIT <span>↗</span></button>
+        </form>
+      </div>
+      <span class="gate-note">dinda dinda dinda dinda dinda dinda just me.</span>
+    </section>
+
+    <section class="story screen" id="story" aria-live="polite" hidden>
+      <div class="story-shell">
+        <header class="topline"><span class="brand"><i>♡</i> a little love letter</span><span class="counter" id="counter"></span></header>
+        <div class="progress" aria-hidden="true"><span id="progress"></span></div>
+        <article class="slide" id="slide"></article>
+        <footer class="controls" id="controls">
+          <button class="back" id="back">← <span>Back</span></button>
+          <div class="dots" id="dots" aria-label="Slide progress"></div>
+          <button class="primary next" id="next"><span>Continue</span> <b>→</b></button>
+        </footer>
+      </div>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
